@@ -1,0 +1,19 @@
+
+# IDE settings
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Editor temporary files
+*.swp
+*.kate-swp
+
+# Environment variables
+.env
+.directorygit reset
