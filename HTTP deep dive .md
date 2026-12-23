@@ -13,7 +13,7 @@ In every flow, there is a **client** and a **server**:
 
 ```mermaid
 flowchart LR
-    Client["Client (Browser / Webpage / App)"] -- "1. Starts connection & sends HTTP request + token/cookie" --> Server["Server (Hosts resources)"]
+    Client["Client (Browser / Webpage / App)"] -- "1. Starts connection & sends HTTP request + token/cookie" <--> Server["Server (Hosts resources)"]
     Server -- "2. Processes request & sends response (HTML, JSON, plain text)" --> Client
 ```
 
@@ -53,3 +53,12 @@ flowchart LR
 ---
 
 ## The Structure of an HTTP Message
+**A Request has :**
+* Method(GET,POST and so on)
+* Resource URL(the **path** they are asking for)
+* HTTP version (like HTTP/1.1)
+* HOST(**the domain**)
+* **Headers**
+* A **blank file** that separates the **headers** from the body
+* **Body**
+
